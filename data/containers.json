@@ -1,0 +1,6 @@
+{"_note":"TC-OCT is real (flyer: loading end of October). Dates/capacity are placeholders until the shipper confirms. EX-* are EXAMPLES only.",
+"containers":[
+{"id":"TC-OCT","name":"Ship end of October","real":true,"port":"Tema","cutoff_date":"2026-10-30","departure_date":"2026-10-31","capacity":120,"status":"open"},
+{"id":"EX-NOV","name":"Mid November (example)","real":false,"port":"Tema","cutoff_date":"2026-11-13","departure_date":"2026-11-15","capacity":120,"status":"open"},
+{"id":"EX-DEC","name":"Christmas (example)","real":false,"port":"Tema","cutoff_date":"2026-12-04","departure_date":"2026-12-06","capacity":120,"status":"open"}
+]}

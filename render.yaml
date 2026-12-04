@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: tc-bot
+    runtime: node
+    plan: starter        # free plan sleeps; Meta webhooks need it awake
+    buildCommand: "true"
+    startCommand: node src/server.js
+    healthCheckPath: /health
+    disk: { name: data, mountPath: /opt/render/project/src/data/live, sizeGB: 1 }
+    envVars:
+      - { key: DATA_DIR, value: /opt/render/project/src/data/live }
+      - { key: WHATSAPP_TOKEN, sync: false }
+      - { key: PHONE_NUMBER_ID, sync: false }
+      - { key: VERIFY_TOKEN, sync: false }
+      - { key: APP_SECRET, sync: false }
+      - { key: ADMIN_PASSWORD, sync: false }
+      - { key: PUBLIC_BASE_URL, sync: false }

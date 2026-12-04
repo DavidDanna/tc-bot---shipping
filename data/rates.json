@@ -1,0 +1,10 @@
+{"_note":"SAMPLE rates from the mockup (barrel/large/medium). Small box, bag, TV are placeholders. Shipper must confirm. Edit freely.",
+"items":[
+{"id":"barrel","label":"Blue barrel","emoji":"🛢️","img":"barrel.jpg","price":{"Accra":180,"Kumasi":195,"Takoradi":195,"Tamale":215,"Other":200}},
+{"id":"large","label":"Large box","emoji":"📦","img":"large.jpg","price":{"Accra":110,"Kumasi":120,"Takoradi":120,"Tamale":135,"Other":125}},
+{"id":"medium","label":"Medium box","emoji":"📦","img":"medium.jpg","price":{"Accra":75,"Kumasi":85,"Takoradi":85,"Tamale":95,"Other":90}},
+{"id":"small","label":"Small box","emoji":"📦","img":"small.jpg","price":{"Accra":50,"Kumasi":55,"Takoradi":55,"Tamale":65,"Other":60}},
+{"id":"bag","label":"Bag of rice (50 lb)","emoji":"🌾","img":"bag.jpg","price":{"Accra":60,"Kumasi":65,"Takoradi":65,"Tamale":75,"Other":70}},
+{"id":"tv","label":"TV (boxed)","emoji":"📺","img":"tv.jpg","price":{"Accra":95,"Kumasi":105,"Takoradi":105,"Tamale":115,"Other":110}}
+],
+"cities":["Accra","Kumasi","Takoradi","Tamale","Other"]}

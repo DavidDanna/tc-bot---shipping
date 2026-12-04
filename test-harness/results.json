@@ -1,0 +1,175 @@
+{
+ "R": [
+  {
+   "n": "Webhook verify handshake",
+   "c": true,
+   "d": ""
+  },
+  {
+   "n": "Wrong verify token rejected",
+   "c": true,
+   "d": ""
+  },
+  {
+   "n": "Unsigned POST rejected (401)",
+   "c": true,
+   "d": ""
+  },
+  {
+   "n": "Malformed JSON does not crash server",
+   "c": true,
+   "d": ""
+  },
+  {
+   "n": "Delivery/read status webhook ignored",
+   "c": true,
+   "d": ""
+  },
+  {
+   "n": "Dashboard requires password",
+   "c": true,
+   "d": ""
+  },
+  {
+   "n": "Dashboard loads with password",
+   "c": true,
+   "d": ""
+  },
+  {
+   "n": "Happy path booking (US +1)",
+   "c": true,
+   "d": ""
+  },
+  {
+   "n": "Happy path booking (Ghana +233 sender)",
+   "c": true,
+   "d": ""
+  },
+  {
+   "n": "Booking from Nigeria +234 number with \"Other town\"",
+   "c": true,
+   "d": ""
+  },
+  {
+   "n": "Duplicate Meta retry deduped",
+   "c": true,
+   "d": ""
+  },
+  {
+   "n": "Track by typed code (lowercase, in sentence)",
+   "c": true,
+   "d": ""
+  },
+  {
+   "n": "Unknown code handled",
+   "c": true,
+   "d": ""
+  },
+  {
+   "n": "New user gibberish → greeting/menu",
+   "c": true,
+   "d": ""
+  },
+  {
+   "n": "Typed quantity 5 accepted",
+   "c": false,
+   "d": ""
+  },
+  {
+   "n": "Typed \"3 boxes\" understood as qty",
+   "c": false,
+   "d": "got: Sorry, I did not understand. 🙏 Please tap a button, or send"
+  },
+  {
+   "n": "Qty \"0\" rejected gracefully",
+   "c": false,
+   "d": ""
+  },
+  {
+   "n": "Qty \"200\" handled (prompt/handoff)",
+   "c": true,
+   "d": "got: Sorry, I did not understand. 🙏 Please tap a button, or send"
+  },
+  {
+   "n": "Twi greeting \"Ete sen\" gets menu",
+   "c": true,
+   "d": ""
+  },
+  {
+   "n": "Free-text intent (\"send barrel\") routed to booking",
+   "c": false,
+   "d": "falls back to generic menu"
+  },
+  {
+   "n": "First-ever message = photo is captured as estimate",
+   "c": true,
+   "d": "photo dropped, menu sent"
+  },
+  {
+   "n": "Unknown interactive type does not break later messages",
+   "c": true,
+   "d": ""
+  },
+  {
+   "n": "Emoji reaction does not trigger \"Sorry I did not understand\"",
+   "c": true,
+   "d": "reaction answered with error+menu"
+  },
+  {
+   "n": "Sticker handled politely",
+   "c": true,
+   "d": ""
+  },
+  {
+   "n": "Re-tapping old Confirm does not create duplicate booking",
+   "c": true,
+   "d": "bookings 1→1"
+  },
+  {
+   "n": "Concurrent: 40 users book simultaneously",
+   "c": true,
+   "d": "40/40 in 506ms"
+  },
+  {
+   "n": "All booking codes unique",
+   "c": true,
+   "d": "44 bookings"
+  },
+  {
+   "n": "No cross-talk between users",
+   "c": true,
+   "d": ""
+  },
+  {
+   "n": "Container fill % updates",
+   "c": true,
+   "d": "88 barrel-eq, 73% of 120"
+  },
+  {
+   "n": "Restart: bookings persisted",
+   "c": true,
+   "d": ""
+  },
+  {
+   "n": "Restart mid-chat: progress survives",
+   "c": true,
+   "d": "got: 🏠 What is the pickup address? Type it, or tap 📎 → Location to share "
+  },
+  {
+   "n": "Restart then tap Confirm: no silent failure",
+   "c": true,
+   "d": ""
+  },
+  {
+   "n": "Stale Confirm with no session gets a reply",
+   "c": true,
+   "d": "no reply (crash: s.address undefined)"
+  }
+ ],
+ "lat": {
+  "p50": 32,
+  "p95": 67,
+  "max": 1054
+ },
+ "conc": 506
+}
